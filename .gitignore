@@ -1,0 +1,13 @@
+# Java
+target/
+*.class
+.idea/
+*.iml
+
+# Node.js
+node_modules/
+.env
+
+# System
+.DS_Store
+Thumbs.db
